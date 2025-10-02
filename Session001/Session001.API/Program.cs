@@ -16,6 +16,12 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
 // Register application services
 builder.Services.AddScoped<IProductService, ProductService>();
 
+// Register procurement phase services
+builder.Services.AddScoped<IToolService, ToolService>();
+builder.Services.AddScoped<IQualityCheckService, QualityCheckService>();
+builder.Services.AddScoped<ISupplierService, SupplierService>();
+builder.Services.AddScoped<IProcurementOrderService, ProcurementOrderService>();
+
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 
